@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cozy Cravings | Fast Food Menu</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, Helvetica, sans-serif;
+    }
+    body{
+      background:#f4f4f4;
+      color:#333;
+    }
+    /* navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 15px 40px;
+  background:linear-gradient(orange, brown);
+}
+
+/* Left Name */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Right Menu */
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin-left: auto; 
+}
+
+.nav-links li {
+  margin-left: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+  color: rgb(17, 17, 17);
+}
+    @media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+  }
+
+
+  .nav-links {
+    flex-direction: column;
+    margin-left: 0;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+}
+
+/* header */
+  
+    header{
+      background:#2e1f1a;
+      color:#fff;
+      padding:20px;
+      text-align:center;
+    }
+    header h1 p {
+         font-size:14px;
+      color:#ffcc80;
+      font-size:36px;
+    }
+    @media (max-width: 768px) {
+  header h1 {
+    font-size: 26px;
+  }
+
+  header p {
+    font-size: 14px;
+  }
+}
+/* menu */
+    .menu{
+      padding:40px 20px;
+      max-width:1200px;
+      margin:auto;
+    }
+    .menu h2{
+      text-align:center;
+      margin-bottom:30px;
+      font-size:30px;
+      color:#2e1f1a;
+    }
+    .menu-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+    @media (max-width: 992px) {
+  .menu {
+    padding: 30px 15px;
+  }
+
+  .menu h2 {
+    font-size: 26px;
+  }
+}
+/* menu card */
+    .menu-card{
+      background:white
+      ;
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.1)
+    }
+    .menu-card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-12px) scale(1.04);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.25);
+}
+ 
+    .menu-card h3{
+      margin-bottom:15px;
+      color:orange;
+      text-align:center;
+    }
+    .item{
+      display:flex;
+      justify-content:space-between;
+      margin-bottom:10px;
+      font-size:14px;
+      border-bottom:1px dashed #af1c1c;
+      padding-bottom:6px;
+    }
+    .price{
+      font-weight:bold;
+      color:#2e1f1a;
+    }
+    @media (max-width: 576px) {
+  .menu-card {
+    padding: 15px;
+  }
+
+  .menu-card h3 {
+    font-size: 18px;
+  }
+
+  .item {
+    font-size: 13px;
+  }
+}
+/* footer */
+
+    footer{
+      background:linear-gradient(orange, brown);
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:30px;
+    }
+@media (max-width: 768px) {
+  footer {
+    font-size: 14px;
+    padding: 12px;
+  }
+}
+
+/* animation */
+
+.menu h2 {
+  animation: fadeUp 1.2s ease forwards;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.menu-card {
+  opacity: 0;
+  animation-duration: 1s;
+  animation-fill-mode: forwards;
+}
+
+/* Left, Up, Right pattern */
+.menu-card:nth-child(3n+1) {
+  animation-name: slideLeft;
+  animation-delay: 0.2s;
+}
+
+.menu-card:nth-child(3n+2) {
+  animation-name: slideUp;
+  animation-delay: 0.4s;
+}
+
+.menu-card:nth-child(3n+3) {
+  animation-name: slideRight;
+  animation-delay: 0.6s;
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+  </style>
+</head>
+<body>
+
+
+<nav class="navbar">
+    <!-- Left Side Name -->
+    <div class="logo">
+      Cozy Cravings
+    </div>
+
+    <!-- Right Side -->
+    <ul class="nav-links">
+      <li><a href="file:///D:/Resaurant%20website/html.index/html.index.html">Home</a></li>
+      <li><a href="file:///D:/Resaurant%20website/html.index/index,html.html">About Us</a></li>
+      <li><a href="file:///D:/Resaurant%20website/html.index/html.html">Menu</a></li>
+      <li><a href="file:///D:/Resaurant%20website/html.index/index.html">Contact Us</a></li>
+    </ul>
+  </nav>
+<section class="menu">
+  <h2>Our Menu</h2>
+  <div class="menu-grid">
+
+    <div class="menu-card">
+      <h3>Burgers</h3>
+      <div class="item"><span>Zinger Burger</span><span class="price">Rs. 400</span></div>
+      <div class="item"><span>Chicken Cheese Burger</span><span class="price">Rs. 450</span></div>
+      <div class="item"><span>Beef Burger</span><span class="price">Rs. 500</span></div>
+      <div class="item"><span>Double Patty Burger</span><span class="price">Rs. 650</span></div>
+      <div class="item"><span>BBQ Chicken Burger</span><span class="price">Rs. 899</span></div>
+    </div>
+
+    <div class="menu-card">
+      <h3>Fries</h3>
+      <div class="item"><span>Regular Fries</span><span class="price">Rs. 200</span></div>
+      <div class="item"><span>Masala Fries</span><span class="price">Rs. 250</span></div>
+      <div class="item"><span>Cheese Fries</span><span class="price">Rs. 300</span></div>
+      <div class="item"><span>Loaded Fries</span><span class="price">Rs. 350</span></div>
+    </div>
+
+    <div class="menu-card">
+      <h3>Rolls</h3>
+      <div class="item"><span>Chicken Chatni Roll</span><span class="price">Rs. 200</span></div>
+      <div class="item"><span>Chicken Mayo Roll</span><span class="price">Rs. 250</span></div>
+      <div class="item"><span>Zinger Roll</span><span class="price">Rs. 350</span></div>
+      <div class="item"><span>Beef Roll</span><span class="price">Rs. 399</span></div>
+      <div class="item"><span>Malai Boti Roll</span><span class="price">Rs. 350</span></div>
+    </div>
+
+    <div class="menu-card">
+      <h3>Pizza</h3>
+      <div class="item"><span>Small Chicken Pizza</span><span class="price">Rs. 600</span></div>
+      <div class="item"><span>Medium Chicken Pizza</span><span class="price">Rs. 800</span></div>
+      <div class="item"><span>Large Chicken Pizza</span><span class="price">Rs. 1499</span></div>
+      <div class="item"><span>Fajita Pizza (Medium)</span><span class="price">Rs. 1599</span></div>
+      <div class="item"><span>Cheese Lover Pizza (Large)</span><span class="price">Rs. 1999</span></div>
+    </div>
+
+    <div class="menu-card">
+      <h3>Broast</h3>
+      <div class="item"><span>1 Piece Broast</span><span class="price">Rs. 280</span></div>
+      <div class="item"><span>2 Piece Broast</span><span class="price">Rs. 520</span></div>
+      <div class="item"><span>4 Piece Broast</span><span class="price">Rs. 980</span></div>
+      <div class="item"><span>Broast Deal</span><span class="price">Rs. 1599</span></div>
+    </div>
+
+    <div class="menu-card">
+      <h3>Momos</h3>
+      <div class="item"><span> 6 pcs Vegetable Momos</span><span class="price">Rs. 400</span></div>
+      <div class="item"><span>6 pcs Chicken Momos (Steam)</span><span class="price">Rs.600</span></div>
+      <div class="item"><span>6 pcs Chicken Momos (Fried)</span><span class="price">Rs.800</span></div>
+      <div class="item"><span>6 pcs Cheese Momos</span><span class="price">Rs.999</span></div>
+    </div>
+
+    <div class="menu-card">
+      <h3>Shakes</h3>
+      <div class="item"><span>Chocolate Shake</span><span class="price">Rs. 499</span></div>
+      <div class="item"><span>Strawberry Shake</span><span class="price">Rs. 299</span></div>
+      <div class="item"><span>Vanilla Shake</span><span class="price">Rs. 295</span></div>
+      <div class="item"><span>Mango Shake</span><span class="price">Rs. 320</span></div>
+      <div class="item"><span>Oreo Shake</span><span class="price">Rs. 350</span></div>
+    </div>
+<div class="menu-card">
+      <h3>Coffee</h3>
+      <div class="item"><span>Espresso</span><span class="price">Rs. 300</span></div>
+      <div class="item"><span>Cappuccino</span><span class="price">Rs.350</span></div>
+      <div class="item"><span>Latte</span><span class="price">Rs.400</span></div>
+      <div class="item"><span>Americano</span><span class="price">Rs.500</span></div>
+      <div class="item"><span>Mocha Coffee</span><span class="price">Rs.550</span></div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Cozy Cravings | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

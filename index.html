@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Cravings</title>
+    <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  padding: 15px 40px;
+  background:linear-gradient(orange,brown);
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin-left: auto;
+}
+
+.nav-links li {
+  margin-left: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+  color: #111;
+}
+
+/* contact */
+.contact-us {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.contact-us h1 {
+  font-size: 26px;
+  margin-bottom: 40px;
+}
+
+/* Cards */
+.contact-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  width: 400px;
+  padding: 30px;
+  border-radius: 10px;
+  background:linear-gradient(rgb(250, 179, 46),rgb(255, 103, 1));
+  color: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+
+.card h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+/* Phone & Location */
+.phone {
+  font-weight: bold;
+  font-size: 18px;
+  color: #111;
+  background: #fff;
+  padding: 6px;
+  margin-bottom: 15px;
+}
+
+.location {
+  font-size: 14px;
+  color: #f7f4f4;
+}
+
+/* footer */
+.footer-info {
+  margin-top: 40px;
+  font-size: 14px;
+}
+
+
+.footer-bottom {
+  margin-top: 150px;
+  background:linear-gradient(orange,brown);
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .footer-bottom {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
+
+
+/* respnsive */
+
+@media (max-width: 768px) {
+
+  /* Navbar */
+  .navbar {
+    flex-direction: column;
+    padding: 15px 20px;
+  }
+
+  .logo {
+    margin-bottom: 10px;
+    font-size: 18px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    margin-left: 0;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+
+  /* Contact Section */
+  .contact-us {
+    padding: 30px 15px;
+  }
+
+  .contact-us h1 {
+    font-size: 22px;
+    margin-bottom: 25px;
+  }
+
+  /* Cards */
+  .contact-cards {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .card {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .card h2 {
+    font-size: 22px;
+  }
+
+  .phone {
+    font-size: 16px;
+  }
+
+  .location {
+    font-size: 13px;
+  }
+
+  /* Footer Info */
+  .footer-info {
+    font-size: 13px;
+    margin-top: 30px;
+  }
+
+  .footer-info a {
+    word-break: break-all;
+  }
+}
+
+/* animation */
+
+.card {
+  opacity: 0;
+  animation: cardUp 2s ease forwards;
+}
+
+/* Different directions */
+.card:nth-child(1) {
+  animation-delay: 0.3s;
+  animation-name: slideLeft;
+}
+
+.card:nth-child(2) {
+  animation-delay: 0.6s;
+  animation-name: cardUp;
+}
+
+.card:nth-child(3) {
+  animation-delay: 0.9s;
+  animation-name: slideRight;
+}
+
+/* Keyframes */
+@keyframes cardUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+    </style>
+</head>
+<body>
+    
+    <nav class="navbar">
+    <div class="logo">
+      Cozy Cravings
+    </div>
+
+    <!-- Right Side -->
+    <ul class="nav-links">
+      <li><a href="file:///D:/Resaurant%20website/html.index/html.index.html">Home</a></li>
+      <li><a href="file:///D:/Resaurant%20website/html.index/index,html.html">About Us</a></li>
+      <li><a href="file:///D:/Resaurant%20website/html.index/html.html">Menu</a></li>
+      <li><a href="file:///D:/Resaurant%20website/html.index/index.html">Contact Us</a></li>
+    </ul>
+  </nav>
+
+    <div class="contact-us">
+        <h1>Contact Us</h1>
+        <div class="contact-cards">
+            <div class="card">
+                <h2>Karachi branch</h2>
+                <p class="phone">123456789</p>
+                <p class="location">Ocean Tower, 20th Floor, G-3, Block -9, Scheme 5, Main Clifton Road, Karachi, Pakistan</p>
+            </div>
+            <div class="card">
+                <h2> Sukkur branch</h2>
+                <p class="phone">001234567</p>
+                <p class="location">military road , Opposite Taj Petrol Pump!</p>
+            </div>
+            <div class="card">
+                <h2> Islamabad branch</h2>
+                <p class="phone">0512726877</p>
+                <p class="location">United Bakery Building, 11. School Rd, F-6 Markaz F-6, Islamabad, Islamabad Capital Territory 44000</p>
+            </div>
+        </div>
+        <div class="footer-info">
+            <p class="helpline">Helpline PAK: <span>111 532 532</span></p>
+            <p class="complaints-email">Complaints Email: <a href="cozycravings@gmail.com">cozycravings@gmail.com</a></p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+  © 2026 Cozy Cravings | All Rights Reserved
+</div>
+
+
+
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cozy Cravings</title>
+    <style>
+      * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+
+}
+
+/* navbar */
+     .navbar {
+  display: flex;
+  align-items: center;
+  padding: 15px 40px;
+  background:linear-gradient(orange, brown);
+}
+
+/* Left Name */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: white;
+}
+
+/* Right Menu */
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin-left: auto; 
+}
+
+.nav-links li {
+  margin-left: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+  color: rgb(17, 17, 17);
+}
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+  }
+
+  .logo {
+    margin-bottom: 10px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    margin-left: 0;
+  }
+
+  .nav-links li {
+    margin: 10px 0;
+  }
+}
+/* about */
+.about.us {
+    background-color: rgb(252, 249, 249);
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+@media (max-width: 992px) {
+  .about-container {
+    padding: 30px;
+  }
+
+  .about.text h2 {
+    font-size: 2rem;
+  }
+
+  .about.text p {
+    font-size: 1rem;
+  }
+}
+
+.about-container {
+    max-width: 1000px;
+    background:linear-gradient(rgb(250, 179, 46),rgb(255, 103, 1));
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.about.text h2 {
+    font-size: 2.5rem;
+    color: peachpuff;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.about.text p {
+    font-size: 1.1rem;
+    color: #faf6f6;
+    line-height: 1.7;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.about.text ul {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.about.text ul li {
+    font-size: 1rem;
+    color: #020202;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background: #fff5ec;
+    border-left: 5px solid #fd2702;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.about.text ul li:hover {
+    transform: translateX(8px);
+    background: #ffe0c7;
+}
+
+.footer-bottom {
+  margin-top: 150px;
+  background:linear-gradient(orange,brown);
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+/* responsive  */
+@media (max-width: 576px) {
+  .about-container {
+    padding: 20px;
+    border-radius: 12px;
+  }
+
+  .about.text h2 {
+    font-size: 1.6rem;
+  }
+
+  .about.text p {
+    font-size: 0.95rem;
+  }
+
+  .about.text ul li {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
+
+/* silde */
+
+.about.text ul li {
+  opacity: 0;
+  animation: slideRight 0.8s ease forwards;
+}
+
+.about.text ul li:nth-child(1) { animation-delay: 0.2s; }
+.about.text ul li:nth-child(2) { animation-delay: 0.4s; }
+.about.text ul li:nth-child(3) { animation-delay: 0.6s; }
+.about.text ul li:nth-child(4) { animation-delay: 0.8s; }
+
+@keyframes slideRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+.about.text ul li {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about.text ul li:hover {
+  transform: translateX(10px) scale(1.02);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.about-container {
+  animation: slideUp 1.2s ease forwards;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.about.text h2,
+.about.text p {
+  animation: slideLeft 1.2s ease forwards;
+}
+
+@keyframes slideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+    <!-- Left Side Name -->
+    <div class="logo">
+      Cozy Cravings
+    </div>
+
+    <!-- Right Side -->
+    <ul class="nav-links">
+      <li><a href="file:///D:/Resaurant%20website/html.index/html.index.html">Home</a></li>
+      <li><a href="file:///D:/Resaurant%20website/html.index/index,html.html">About Us</a></li>
+      <li><a href="file:///D:/Resaurant%20website/html.index/html.html">Menu</a></li>
+      <li><a href="file:///D:/Resaurant%20website/html.index/index.html">Contact Us</a></li>
+    </ul>
+  </nav>
+    <section class="about us">
+        <div class="about-container">
+            <div class="about text">
+   <h2>About Cozy Cravings</h2> 
+   <p>Cozy Cravings was created for people who don't compromise when it comes to taste.</p>
+  <p>We Believe fast food should be bold,satisfying, and unforgettable.
+  From juicy burgers to thick milkshakes,every item on our menu is made to feed your crazy cravings.</p>
+   
+  <p style="color: white; font-weight: bold;">Here's why our customers love us </p>
+  <ul>
+    <li>Fresh ingredients in every dish </li>
+    <li>Warm, cozy atmosphere</li>
+    <li>Friendly and attentive staff</li>
+    <li>Delicious menu made for comfort</li>
+   </ul>
+</div>
+
+</div>
+</section>
+  <div class="footer-bottom">
+  © 2026 Cozy Cravings | All Rights Reserved
+</div>
+
+</body>
+</html>
